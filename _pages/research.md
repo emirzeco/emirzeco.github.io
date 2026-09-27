@@ -24,6 +24,6 @@ Bienstman, S., Zecovic, E. and Gangl, M. (2025). Income variables for the ISSP. 
 
 *Means-Tested Benefit Receipt and Relationship Satisfaction among Couples in the UK* 
 
-*In-Work Benefits and Labor Market Trajectories of Low-Income Recipients*
+*In-Work Benefit Receipt and Long-Term Labor Market Trajectories in the UK and Germany: Stepping Stone or Lock-In?*
 
 *Do In-Work Benefits Reshape Household Employment Distribution? Gendered Effects among Primary and Secondary Earners*
