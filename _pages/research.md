@@ -17,13 +17,15 @@ I'll e asking and answering the following questions:
 
 # Publications
 
-Bienstman, S., Zecovic, E. and Gangl, M. (2025). Income variables for the ISSP. POLAR Working Paper #10. Frankfurt: Goethe University. [https://doi.org/10.17605/OSF.IO/WZ4RS](https://osf.io/xs8t5/overview)
+Bienstman, S., Zecovic, E. and Gangl, M. (2025). *Income variables for the ISSP. POLAR Working Paper #10*. Frankfurt: Goethe University. [https://doi.org/10.17605/OSF.IO/WZ4RS](https://osf.io/xs8t5/overview)
 
 # Publications (work-in-progress)
 
 
-*Means-Tested Benefit Receipt and Relationship Satisfaction among Couples in the UK* 
+Zecovic, Emir: *Means-Tested Benefit Receipt and Relationship Satisfaction among Couples in the UK* 
 
-*In-Work Benefit Receipt and Long-Term Labor Market Trajectories in the UK and Germany: Stepping Stone or Lock-In?*
+Zecovic, Emir: *In-Work Benefit Receipt and Long-Term Labor Market Trajectories in the UK and Germany: Stepping Stone or Lock-In?*
 
-*Do In-Work Benefits Reshape Household Employment Distribution? Gendered Effects among Primary and Secondary Earners*
+Zecovic, Emir: *Do In-Work Benefits Reshape Household Employment Distribution? Gendered Effects among Primary and Secondary Earners*
+
+Brülle, Jan; Zecovic, Emir; Trübner, Miriam: *Honey, We Need to Talk About Money. Longitudinal Evidence on Economic Well-Being and Relationship Satisfaction*
